@@ -354,7 +354,7 @@ In the Pipeline configuration:
 1. Under **Pipeline**, set:
    - Definition: **Pipeline script from SCM**
    - SCM: **Git**
-   - Repository URL: `https://github.com/Abhi-3009/pharma-devops-project.git`
+   - Repository URL: `https://github.com/nikx-Domain/pharma-devops-project.git`
    - Branch: `*/main`
    - Script Path: `jenkins/Jenkinsfile`
 2. Click **Save**
@@ -462,7 +462,7 @@ docker build -t pharma-supply-chain:latest -f docker/Dockerfile .
 
 ### Step 4: Update Deployment Manifest (if using local image)
 
-If using Option A (local build), edit [deployment.yaml](file:///Users/abhijeetrai/Desktop/spe-major-proj/k8s/deployment.yaml):
+If using Option A (local build), edit [deployment.yaml](file:///Users/NIKHIL AGRAWAL/Desktop/spe-major-proj/k8s/deployment.yaml):
 
 ```yaml
 containers:
@@ -632,7 +632,7 @@ flowchart TD
 #### Gitleaks (Secrets Detection)
 - Scans the entire Git history for patterns matching secrets
 - Detects: API keys, AWS credentials, database passwords, JWT tokens
-- Uses regex rules defined in [.gitleaks.toml](file:///Users/abhijeetrai/Desktop/spe-major-proj/.gitleaks.toml)
+- Uses regex rules defined in [.gitleaks.toml](file:///Users/NIKHIL AGRAWAL/Desktop/spe-major-proj/.gitleaks.toml)
 - Pipeline breaks on **any** detection (zero tolerance for leaked secrets)
 
 #### Trivy (Container Image Scan)

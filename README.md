@@ -135,7 +135,7 @@ pharma-devops-project/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Abhi-3009/pharmaceutical-supply-chain.git
+git clone https://github.com/nikx-Domain/pharmaceutical-supply-chain.git
 cd pharmaceutical-supply-chain
 
 # Install dependencies
@@ -418,6 +418,6 @@ Block 0 (Genesis)          Block 1 (Drug Reg)         Block 2 (Shipment)
 
 ## 👤 Author
 
-**Abhijeet Rai** & **Nikhil Garg**
+**Nikhil Garg**
 
 Built as a Major Project for Secure Pharmaceutical Supply Chain with DevSecOps practices.
